@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Helena Lima | Análise de Dados e Desenvolvimento Web</title>
+    <meta
+      name="description"
+      content="Portfólio de Helena Paulino de Lima: analista de dados (SQL, ETL, dashboards) e desenvolvedora web."
+    />
+    <link rel="icon" href="./assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#inicio">Helena Lima</a>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Abrir menu"
+      >
+        Menu
+      </button>
+      <nav id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#paineis">Projetos</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-text">
+          <p class="role">Analista de dados e desenvolvedora web</p>
+          <h1>Transformo dados em decisões e ideias em sites que funcionam.</h1>
+          <p class="lead">
+            Sou Helena Paulino de Lima, pós-graduada em Ciência de Dados e
+            Inteligência Artificial. Crio dashboards e análises para a tomada de descisão
+            de forma estratégica e desenvolvo interfaces web tranformando ideias em realidade.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#paineis">Ver projetos</a>
+            <a
+              class="btn"
+              href="./assets/Curriculo.pdf"
+              download="Curriculo-Helena-Lima.pdf"
+              >Baixar currículo</a
+            >
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img
+            src="./assets/helena.jpg"
+            alt="Helena sorrindo, de óculos e cabelo longo e cacheado"
+            width="400"
+            height="400"
+          />
+        </figure>
+      </section>
+
+      <section class="sec" id="sobre">
+        <h2>Sobre mim</h2>
+        <div class="about">
+          <div class="about-text">
+            <p>
+              Sou formada em Análise e Desenvolvimento de Sistemas e
+              pós-graduada em Ciência de Dados e Inteligência Artificial. Atuo
+              como analista de projetos com foco em Business Intelligence:
+              estruturo, transformo e analiso dados por meio de ETL para gerar
+              insights que ajudam a gestão e a operação a decidir melhor.
+            </p>
+            <p>
+              Crio dashboards para áreas como Comercial, Logística, Compras e
+              Financeiro, usando SQL, GoodData e Excel, e também realizo ações
+              para aumentar a cultura de dados na empresa.
+            </p>
+            <p>
+              Também desenvolvo para a web e uso inteligência artificial como
+              aliada para entregar aplicações com mais agilidade. Tenho formação
+              técnica em Manutenção Automotiva e representei o SENAI Pernambuco
+              na etapa nacional da WorldSkills Brasil, em Tecnologia Automotiva.
+            </p>
+          </div>
+          <figure class="about-photo">
+            <img
+              src="./assets/evento.jpg"
+              alt="Helena em frente ao letreiro luminoso do Universo TOTVS"
+              loading="lazy"
+              width="400"
+              height="400"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="sec" id="experiencia">
+        <h2>Experiência</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">2024 até hoje</p>
+            <h3>Analista de projetos em Business Intelligence</h3>
+            <p class="where">Cardeal Distribuidora</p>
+            <p>
+              Crio dashboards com insights estratégicos para Comercial,
+              Logística, Compras e Financeiro, ajudando na decisão da gestão e
+              da operação. Realizo o processo de ETL com SQL, GoodData e Excel e
+              promovo ações para aumentar a cultura de dados da empresa.
+            </p>
+          </li>
+          <li>
+            <p class="when">2023 a 2024</p>
+            <h3>Docente de eletricidade automotiva</h3>
+            <p class="where">SENAI Caruaru</p>
+            <p>
+              Ministrei o curso de Eletricista de Automóveis, com aulas teóricas
+              e práticas para que os alunos aprendessem a diagnosticar, reparar
+              e manter os sistemas elétricos de veículos modernos.
+            </p>
+          </li>
+          <li>
+            <p class="when">2023 a 2024</p>
+            <h3>Mentora de robótica</h3>
+            <p class="where">SESI Caruaru, torneio First Lego League</p>
+            <p>
+              Mentorei a equipe de robótica da escola na temporada 23/24,
+              apoiando os alunos em programação, elaboração do projeto e
+              trabalho em equipe.
+            </p>
+          </li>
+          <li>
+            <p class="when">2022 a 2023</p>
+            <h3>Competidora em Tecnologia Automotiva</h3>
+            <p class="where">WorldSkills, representando o SENAI Pernambuco</p>
+            <p>
+              Representei o SENAI Pernambuco na etapa nacional da WorldSkills
+              Brasil como a única mulher na modalidade Tecnologia Automotiva.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="sec" id="paineis">
+        <h2>Painéis</h2>
+        <p class="sec-intro">
+          Dashboards que construí em Power BI. Os arquivos .pbix e a
+          documentação de cada um estão nos repositórios do GitHub.
+        </p>
+        <ul class="chips tools-line">
+          <li>SQL</li>
+          <li>ETL</li>
+          <li>Modelagem de dados</li>
+          <li>GoodData</li>
+          <li>BigQuery</li>
+          <li>Power BI</li>
+          <li>DAX</li>
+          <li>Looker Studio</li>
+          <li>Excel</li>
+          <li>Google Sheets</li>
+        </ul>
+        <div class="cards" id="paineisLista"></div>
+      </section>
+
+      <section class="sec" id="projetos">
+        <h2>Projetos</h2>
+        <p class="sec-intro">
+          Projetos web. Os repositórios completos estão no
+          <a
+            href="https://github.com/Helenapl145"
+            target="_blank"
+            rel="noopener"
+            >meu GitHub</a
+          >.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <img
+              src="./assets/projeto-1.png"
+              alt="Tela do site Oportuniza no celular"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h3>Oportuniza</h3>
+              <p>
+                Site que reúne oportunidades de estudo e capacitação para
+                jovens, criado a partir de um hackathon com foco social.
+              </p>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Git e GitHub</li>
+              </ul>
+              <p class="links">
+                <a
+                  href="https://helenapl145.github.io/projetoOportuniza/"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver site</a
+                ><a
+                  href="https://github.com/Helenapl145/projetoOportuniza"
+                  target="_blank"
+                  rel="noopener"
+                  >Código</a
+                >
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              src="./assets/projeto-2.png"
+              alt="Tela do site Eita Mundo no celular"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h3>Eita Mundo</h3>
+              <p>
+                Loja virtual de caixas com itens temáticos de diferentes lugares
+                do mundo, com planos, doação e cadastro.
+              </p>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git e GitHub</li>
+              </ul>
+              <p class="links">
+                <a
+                  href="https://eita-mundo.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver site</a
+                ><a
+                  href="https://github.com/Helenapl145/eitaMundo"
+                  target="_blank"
+                  rel="noopener"
+                  >Código</a
+                >
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              src="./assets/projeto-pokedex.png"
+              alt="Tela da Pokédex mostrando o Bulbasaur, com campo de busca e botões de navegação"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <h3>Pokédex</h3>
+              <p>
+                Interface que consome a API de Pokémon para exibir cada
+                personagem, com busca por nome ou número e navegação entre eles.
+              </p>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>API</li>
+                <li>Git e GitHub</li>
+              </ul>
+              <p class="links">
+                <a
+                  href="https://helenapl145.github.io/pokedex/"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver site</a
+                ><a
+                  href="https://github.com/Helenapl145/pokedex"
+                  target="_blank"
+                  rel="noopener"
+                  >Código</a
+                >
+              </p>
+            </div>
+          </article>
+        </div>
+        <h3 class="more-title">Mais no GitHub</h3>
+        <ul class="repos">
+          <li>
+            <a
+              href="https://github.com/Helenapl145/OrdemDeServico"
+              target="_blank"
+              rel="noopener"
+              ><strong>Ordem de Serviço</strong
+              ><span
+                >Sistema web que digitaliza o diagnóstico de motocicletas, no
+                lugar das fichas de papel.</span
+              >
+              <ul class="chips">
+                <li>JavaScript</li>
+              </ul></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Helenapl145/Ambulante"
+              target="_blank"
+              rel="noopener"
+              ><strong>Ambulante</strong
+              ><span
+                >Ajuda pessoas a encontrar vendedores ambulantes pela cidade
+                (TypeScript).</span
+              >
+              <ul class="chips">
+                <li>TypeScript</li>
+              </ul></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Helenapl145/snakeGame"
+              target="_blank"
+              rel="noopener"
+              ><strong>Snake Game</strong
+              ><span>Jogo da cobrinha feito com tecnologias web.</span>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Helenapl145/FoodBox"
+              target="_blank"
+              rel="noopener"
+              ><strong>FoodBox</strong
+              ><span>Projeto criado em um evento de programação.</span>
+              <ul class="chips">
+                <li>HTML</li>
+              </ul></a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section class="sec" id="formacao">
+        <h2>Formação e certificações</h2>
+        <div class="edu">
+          <div>
+            <h3>Formação</h3>
+            <ul>
+              <li>
+                <strong>Ciência de Dados e Inteligência Artificial</strong>,
+                Anhanguera
+              </li>
+              <li>
+                <strong>Análise e Desenvolvimento de Sistemas</strong>,
+                Anhanguera
+              </li>
+              <li><strong>Inglês avançado</strong>, SENAC</li>
+              <li><strong>Técnico em Manutenção Automotiva</strong>, SENAI</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Certificações</h3>
+            <ul>
+              <li>BigQuery para Analista de Dados, Google</li>
+              <li>Introdução à Cyber Segurança, Cisco</li>
+              <li>Azure Fundamentals, Microsoft</li>
+              <li>Office Specialist Excel, Microsoft</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sec contact" id="contato">
+      <h2>Vamos conversar?</h2>
+      <p>
+        Estou aberta a oportunidades em análise de dados e desenvolvimento web,
+        e a trocar ideias sobre projetos.
+      </p>
+      <ul class="contact-links">
+        <li>
+          <a class="btn primary" href="mailto:helenapl145@gmail.com"
+            >helenapl145@gmail.com</a
+          >
+        </li>
+        <li>
+          <a
+            class="btn"
+            href="https://www.linkedin.com/in/helena-lima-9269971b4/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+        </li>
+        <li>
+          <a
+            class="btn"
+            href="https://github.com/Helenapl145"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </li>
+        <li>
+          <a
+            class="btn"
+            href="https://www.workana.com/freelancer/b17514284f2570450db811efc5f1ea61"
+            target="_blank"
+            rel="noopener"
+            >Workana</a
+          >
+        </li>
+      </ul>
+      <p class="copy">© 2026 Helena Lima</p>
+    </footer>
+    <script src="./main.js"></script>
+  </body>
+</html>
